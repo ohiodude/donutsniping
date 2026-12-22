@@ -1,0 +1,7 @@
+{
+  "required": false,
+  "package": "com.donutpay.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["ItemInHandRendererMixin", "LivingEntityMixin"],
+  "injectors": { "defaultRequire": 0 }
+}

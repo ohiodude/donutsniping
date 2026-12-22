@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "donutpay",
+  "version": "${version}",
+  "name": "Donut Pay",
+  "description": "Client-side payment reactions, auction timer, profit tracker and first-person animation options for Donut SMP.",
+  "authors": ["Donut"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.donutpay.DonutPayClient"]
+  },
+  "mixins": ["donutpay.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
